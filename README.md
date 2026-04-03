@@ -172,12 +172,4 @@ The Docker image uses:
 
 ## AI usage disclosure
 
-AI tools were used to review structure and implementation approach.
-
-Manual work included:
-- application implementation
-- runtime configuration
-- logging
-- graceful shutdown
-- Dockerization
-- testing and verification
+AI tools (ChatGPT) were used to assist with design decisions, code review, and implementation suggestions.
